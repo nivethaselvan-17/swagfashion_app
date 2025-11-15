@@ -1,0 +1,39 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.user-image, .dress-selection, .try-on-result {
+    border: 1px solid #ccc;
+    padding: 20px;
+    width: 30%;
+}
+
+#user-img, #try-on-img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+#user-image-upload {
+    display: none; /* Hide the default file input */
+}
+
+label[for="user-image-upload"] {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+label[for="user-image-upload"]:hover {
+    background-color: #3e8e41;
+}

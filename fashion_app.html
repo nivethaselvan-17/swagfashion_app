@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Dress Try-On</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Virtual Dress Try-On</h1>
+
+    <div class="container">
+        <div class="user-image">
+            <img id="user-img" src="placeholder-user.png" alt="User Image">
+            <input type="file" id="user-image-upload" accept="image/*">
+            <label for="user-image-upload">Upload Your Image</label>
+        </div>
+
+        <div class="dress-selection">
+            <h2>Select a Dress</h2>
+            <div id="dress-options">
+                <!-- Dress options will be dynamically loaded here -->
+            </div>
+        </div>
+
+        <div class="try-on-result">
+            <h2>Try-On Result</h2>
+            <img id="try-on-img" src="placeholder-dress.png" alt="Try-On Result">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
